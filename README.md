@@ -34,7 +34,7 @@ Add AEGIS-402 to any MCP-compatible client (Claude Desktop, Cursor, Windsurf, cu
   "mcpServers": {
     "aegis-402": {
       "type": "streamable-http",
-      "url": "[https://x402.trisferico.com/mcp](https://x402.trisferico.com/mcp)"
+      "url": "https://x402.trisferico.com/mcp"
     }
   }
 }
@@ -46,10 +46,10 @@ Add AEGIS-402 to any MCP-compatible client (Claude Desktop, Cursor, Windsurf, cu
 
 ```bash
 # 1. Free discovery
-curl -s [https://x402.trisferico.com/llms.txt](https://x402.trisferico.com/llms.txt)
+curl -s https://x402.trisferico.com/llms.txt
 
 # 2. Request a paid route (returns HTTP 402 with Base USDC payment requirements)
-curl -i [https://x402.trisferico.com/v1/base-risk](https://x402.trisferico.com/v1/base-risk)
+curl -i https://x402.trisferico.com/v1/base-risk
 ```
 
 Any x402-compatible agent wallet (`@x402/fetch`, Coinbase AgentKit, or EIP-3009 signer) automatically handles the `402 Payment Required` challenge, signs the USDC authorization on Base, and receives the JSON payload in a single round-trip.
