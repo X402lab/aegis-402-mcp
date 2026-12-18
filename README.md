@@ -2,6 +2,7 @@
 
 **AEGIS-402** is a self-hosted **Model Context Protocol (MCP)** and **HTTP 402 (x402)** data server settling in **USDC on Base (`eip155:8453`)**.
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/x402lab-aegis-402-mcp-2dt8u7?v=822bdcf3d49a006d3d150bbc8c534085)](https://m8ven.ai/mcp/x402lab-aegis-402-mcp-2dt8u7?s=readme)
 Built for autonomous AI agents, trading bots, and DeFi workflows that need real-time risk data with **zero API keys, zero accounts, and instant per-call USDC micropayments**.
 
 - **Official MCP Registry:** `com.trisferico.x402/aegis-402`
